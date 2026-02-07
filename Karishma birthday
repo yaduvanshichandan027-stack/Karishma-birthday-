@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Karishma 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 40px 20px;
+}
+
+h1 {
+    font-size: 3em;
+    color: #ff4d88;
+    animation: pop 2s infinite;
+}
+
+@keyframes pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.subtitle {
+    font-size: 1.4em;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card p {
+    font-size: 1.2em;
+    line-height: 1.8;
+    color: #333;
+}
+
+.emoji {
+    font-size: 1.6em;
+}
+
+.heart {
+    color: #ff3366;
+    animation: beat 1.5s infinite;
+}
+
+@keyframes beat {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+.gif-box img {
+    width: 260px;
+    border-radius: 20px;
+    margin: 15px;
+}
+
+.footer {
+    margin-top: 40px;
+    font-size: 1.1em;
+    color: #666;
+}
+
+button {
+    margin-top: 25px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4d88;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #ff2f73;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎉 Happy Birthday Karishma 🎂💖</h1>
+    <div class="subtitle">
+        Today is not just a day… it’s **YOUR day** 🥰✨
+    </div>
+
+    <div class="card">
+        <p>
+            Dear Karishma 🌸  
+            <br><br>
+            On this special day, I just want you to know how amazing you truly are ✨  
+            Your smile has a way of making everything feel lighter ☀️  
+            Your presence makes normal moments feel special 💫  
+            And honestly… the world feels a little better just because you’re in it 🥹💖
+        </p>
+    </div>
+
+    <div class="gif-box">
+        <!-- You can replace these with real GIF links -->
+        <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="Cute Gif">
+        <img src="https://media.giphy.com/media/l0MYC0LajbaPoEADu/giphy.gif" alt="Birthday Gif">
+    </div>
+
+    <div class="card">
+        <p>
+            💌 I hope your birthday is filled with:  
+            <br>🎂 Sweet cake  
+            <br>🎁 Cute surprises  
+            <br>😂 Endless laughter  
+            <br>🌈 Beautiful moments  
+            <br><br>
+            And may every wish you make today come true 💫  
+            Because someone like you truly deserves all the happiness in the world 🌍💖
+        </p>
+    </div>
+
+    <div class="card">
+        <p>
+            I don’t know how to say this perfectly…  
+            but you are kind of special to me 🥰  
+            Maybe more than special 💗  
+            <br><br>
+            Every time I see your name, I smile 😊  
+            Every time I think of you, my heart does this little thing 💓  
+            And today, I just wanted to make you feel as happy  
+            as you unknowingly make me feel 💕
+        </p>
+    </div>
+
+    <div class="card">
+        <p class="emoji">
+            🌷 Stay cute  
+            🌷 Stay kind  
+            🌷 Stay you  
+            <br><br>
+            And never forget…  
+            You are someone’s reason to smile today 😌💖
+        </p>
+    </div>
+
+    <h2 class="heart">💖💖💖</h2>
+
+    <button onclick="alert('Once again… Happy Birthday Karishma 🥰🎉🎂')">
+        Click for a Surprise 🎁
+    </button>
+
+    <div class="footer">
+        Made with 💖, smiles 😊, and a tiny crush 🥰  
+        <br>
+        Happy Birthday once again, Karishma 🌸
+    </div>
+
+</div>
+
+</body>
+</html>
